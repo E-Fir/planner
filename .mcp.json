@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "task-planner-mcp": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": ".",
+      "env": {
+        "MCP_LOG_LEVEL": "info",
+        "MCP_TRANSPORT_TYPE": "stdio",
+        "PLANNER_DATA_DIR": "./planner",
+        "PLANNER_DEFAULT_FILE": "tasks.yaml"
+      }
+    }
+  }
+}
